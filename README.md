@@ -5,9 +5,17 @@
 
 Here are some ideas to get you started: 
 -->
-- 🔭 I’m currently working on the Yaqth application with a business accelerator & my graduation project (PCPS), where I apply Artificial Intelligence and Machine Learning to build innovative solutions.
-- 🌱 I’m currently learning Advanced MLOps, Advanced LLMs and Generative AI, and Solutions Architecture, focusing on building and deploying scalable AI-driven solutions.
-- 👯 I’m looking to collaborate on innovative AI projects and real-world solutions.
-- 💬 Ask me about leveraging Artificial Intelligence to create real-world and impactful solutions.
-- 📫 How to reach me: ali.a.alzahrani2000@gmail.com
+## Hi there 👋
+
+- 🎓 Computer Science graduate from Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh
+- 🤖 Former Agentic AI Engineer Intern at APTWatch (co-op training)
+- 🔭 I'm currently working on:
+  - [Mirsad (مرصاد)](https://github.com/Ali-AL-Zahrani/mirsad): AI early-warning from free satellite imagery (Sentinel-1/2) with Arabic reports by ALLaM
+  - Yaqth: epilepsy seizure prediction via Apple Watch, with a business accelerator
+- ✅ Graduation project: PCPS, pancreatic cancer prediction on iOS/watchOS
+- 🏆 Hackathons: NASA Space Apps (Galaxy Hunters, TERRA-SENTINEL) · GeoSpace
+- 🌱 I'm currently learning Advanced MLOps, LLMs & Generative AI, and Solutions Architecture, plus the SAAI Full Stack AI Engineering bootcamp
+- 👯 I'm looking to collaborate on innovative AI projects and real-world solutions
+- 💬 Ask me about LLM integration, RAG, multi-agent systems, and AI for healthcare & space
+- 📫 How to reach me: [LinkedIn](https://linkedin.com/in/ali-ahmed-alzahrani)
 - ⚡ Fun fact: I make a pretty good Saudi coffee
